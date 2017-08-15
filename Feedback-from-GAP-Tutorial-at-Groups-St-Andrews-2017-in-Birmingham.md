@@ -72,8 +72,8 @@
 - Maybe redisign the lesson in a way that it is enough just to start GAP
   at any location for the first episode? It should be explained how to start 
   it in different operating system in more details ("Run bin/gap.sh script to 
-  start GAP" (in GAP installation instructions) is not clear to those who had 
-  never used the terminal. However, we still want to introduce LogTo later, 
+  start GAP" in GAP installation instructions is not clear to those who had 
+  never used the terminal). However, we still want to introduce LogTo later, 
   and that requires understanding where that file will be created. Maybe 
   LogTo can then be introduced before creating functions (e.g. prototype 
   code interactively, then use LogTo file to convert it into a script with
