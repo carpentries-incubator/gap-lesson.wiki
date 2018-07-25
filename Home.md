@@ -9,3 +9,13 @@ How to update template by @gvwilson:
 and then merge as needed (but there should not be any conflicts, since 
 people should not edit/modify the files stored in 'styles' in lesson 
 repositories).
+
+# Feedback
+
+We typeset the post-workshop feedback that has been received on sticky notes:
+
+* [CoDiMa Training School](https://github.com/alex-konovalov/gap-lesson/wiki/Feedback-from-CoDiMa-Training-School-(Manchester,-2015)) (Manchester, 2015)
+* [CoDiMa Training School](https://github.com/alex-konovalov/gap-lesson/wiki/Feedback-from-CoDiMa-Training-School-(Edinburgh,-2016)) (Edinburgh, 2016)
+* [GAP Tutorial at Groups St Andrews 2017](https://github.com/alex-konovalov/gap-lesson/wiki/Feedback-from-GAP-Tutorial-at-Groups-St-Andrews-2017-in-Birmingham) (Birmingham, 2017)
+* [GAP Tutorial at PGTC 2018](https://github.com/alex-konovalov/gap-lesson/wiki/Feedback-from-GAP-Tutorial-at-PGTC-2018-in-St-Andrews) (St Andrews, 2018)
+
