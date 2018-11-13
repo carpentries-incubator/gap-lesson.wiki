@@ -10,6 +10,10 @@ and then merge as needed (but there should not be any conflicts, since
 people should not edit/modify the files stored in 'styles' in lesson 
 repositories).
 
+# Frequently Asked Questions
+
+See [this page](https://github.com/alex-konovalov/gap-lesson/wiki/Frequently-Asked-Questions)
+
 # Feedback
 
 We typeset the post-workshop feedback that has been received on sticky notes:
