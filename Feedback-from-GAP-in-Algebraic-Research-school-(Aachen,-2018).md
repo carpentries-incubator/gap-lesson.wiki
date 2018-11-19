@@ -66,6 +66,5 @@ This seesion started with revising how to work with files, and then continued to
 - Tempo was a lot higher than this morning (but still OK)
 - A little bit too long (and in some moments a bit too fast)
 - A bit too long
--
 
 
