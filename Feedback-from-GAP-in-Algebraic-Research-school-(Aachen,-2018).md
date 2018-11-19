@@ -58,5 +58,14 @@ This seesion started with revising how to work with files, and then continued to
 - The pacing was perfect
 
 # Pink notes
+- Would like more small programming exercises to figure out yourself
+- More on Jupyter visualisations - could be used more
+- I would like to see more about the Jupyter notebook!
+- Quite technical details for a first introduction ;)
+- Make checkpoints of the file so that people can catch up in etherpad
+- Tempo was a lot higher than this morning (but still OK)
+- A little bit too long (and in some moments a bit too fast)
+- A bit too long
+-
 
 
