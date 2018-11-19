@@ -3,6 +3,26 @@
 This session ended up with saving code into files.
 
 # Green notes
+- Nice step-by-step introduction
+- Good organisation of materials and presentation
+- Good presentation of materials
+- The content are quite well organised 
+- Idea with stickers is cool. This really makes asking questions easier
+- I really like the use of stickers as tools for asking for help and give feedback
+- Good idea the tickets!
+- I really liked the tutorial, well explained, and differences between listing on a group elements or a group G!!!
+- Appropriate speed
+- Started from the beginning, easy to follow
+- The session was understandable
+- Slow and good tempo, I could follow
+- The tempo was perfect. It was not to fast s.t. I could follow
+- I learned a lot of interesting 'short' commands
+- Lots of shortcuts - I am very lazy
+- Very useful tips on optimising the working process (autocompletion etc)
+- Many nice details
+- Average order is a nice example
+- "Real-life" example of application (average order of group elements) that demonstrate necessary syntax =)
+- Good to solve a simple problem, not only technical details
 
 # Pink notes
 - Could move faster (but I understand why it is not)
