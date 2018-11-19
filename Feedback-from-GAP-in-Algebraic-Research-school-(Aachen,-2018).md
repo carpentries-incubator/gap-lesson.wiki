@@ -45,6 +45,17 @@ This session ended up with saving code into files.
 This seesion started with revising how to work with files, and then continued to test files and the rest of the lesson, and also included Jupyter demonstration using Binder.
 
 # Green notes
+- Programming with a goal in mind
+- Interesting lecture
+- Examples were interesting
+- Very informative and useful
+- Interesting facts and commands; nice examples
+- Like presentation of different packages -> also interesting for people knowing GAP
+- Excellent the Jupyter notebook!! Incredible! I would like to see more about this application.
+- References to "modern" interfaces like Jupyter instead of command line
+- Some interesting tricks for people who already know GAP
+- The graphical applications were awesome!
+- The pacing was perfect
 
 # Pink notes
 
