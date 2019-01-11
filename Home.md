@@ -18,11 +18,11 @@ See [this page](https://github.com/alex-konovalov/gap-lesson/wiki/Frequently-Ask
 
 We record where and by whom this lesson has been taught. We also collect the post-workshop feedback that has been received on sticky notes, when possible. To see the feedback, click on the link below.
 
-1. [CoDiMa Training School](https://github.com/alex-konovalov/gap-lesson/wiki/Feedback-from-CoDiMa-Training-School-(Manchester,-2015)) (Manchester, 2015) by Alexander Konovalov
-2. [CoDiMa Training School](https://github.com/alex-konovalov/gap-lesson/wiki/Feedback-from-CoDiMa-Training-School-(Edinburgh,-2016)) (Edinburgh, 2016) by Alexander Konovalov
+1. [CoDiMa Training School](https://www.codima.ac.uk/school2015/) (Manchester, 2015) by Alexander Konovalov [[feedback](https://github.com/alex-konovalov/gap-lesson/wiki/Feedback-from-CoDiMa-Training-School-(Manchester,-2015))]
+2. [CoDiMa Training School](https://www.codima.ac.uk/school2016/) (Edinburgh, 2016) by Alexander Konovalov [[feedback](https://github.com/alex-konovalov/gap-lesson/wiki/Feedback-from-CoDiMa-Training-School-(Edinburgh,-2016))]
 3. [Summer School on Finite Geometry](https://ftmakroglu05.github.io/Finite-Geometry-School/) (Brighton, 2017) by Chris Jefferson
-4. [GAP Tutorial at Groups St Andrews 2017](https://github.com/alex-konovalov/gap-lesson/wiki/Feedback-from-GAP-Tutorial-at-Groups-St-Andrews-2017-in-Birmingham) (Birmingham, 2017) by Alexander Konovalov
-5. Aachen, March 2018 (fork at https://github.com/lbfm-rwth/gap-lesson) taught by LBFM-RWTH members
-6. [GAP Tutorial at PGTC 2018](https://github.com/alex-konovalov/gap-lesson/wiki/Feedback-from-GAP-Tutorial-at-PGTC-2018-in-St-Andrews) (St Andrews, 2018) by Alexander Konovalov
+4. [GAP Tutorial at Groups St Andrews 2017](https://www.codima.ac.uk/gsta2017/) (Birmingham, 2017) by Alexander Konovalov [[feedback](https://github.com/alex-konovalov/gap-lesson/wiki/Feedback-from-GAP-Tutorial-at-Groups-St-Andrews-2017-in-Birmingham)]
+5. Training school in Aachen, March 2018 (fork at https://github.com/lbfm-rwth/gap-lesson) by Dominik Bernhardt, Christoph Schönnenbeck,  Sergio Siccha.
+6. [GAP Tutorial at PGTC 2018](https://www.codima.ac.uk/pgtc2018/) (St Andrews, 2018) by Alexander Konovalov [[feedback](https://github.com/alex-konovalov/gap-lesson/wiki/Feedback-from-GAP-Tutorial-at-PGTC-2018-in-St-Andrews)]
 7. [Software Tools for Mathematics](http://stm.famnit.upr.si/) (Koper, 2018) by Alexander Konovalov
-8. [GAP Tutorial at GAP in Algebraic Research school](https://github.com/alex-konovalov/gap-lesson/wiki/Feedback-from-GAP-in-Algebraic-Research-school-(Aachen,-2018)) (Aachen, 2018) by Alexander Konovalov and Sergio Siccha
+8. [GAP Tutorial at GAP in Algebraic Research school](https://lbfm-rwth.github.io/gap-in-algebraic-research-2018/) (Aachen, 2018) by Alexander Konovalov and Sergio Siccha [[feedback](https://github.com/alex-konovalov/gap-lesson/wiki/Feedback-from-GAP-in-Algebraic-Research-school-(Aachen,-2018))]
