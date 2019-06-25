@@ -27,3 +27,4 @@ We record where and by whom this lesson has been taught. We also collect the pos
 7. [Software Tools for Mathematics](http://stm.famnit.upr.si/) (Koper, September 2018) by Alexander Konovalov
 8. [GAP Tutorial at GAP in Algebraic Research school](https://lbfm-rwth.github.io/gap-in-algebraic-research-2018/) (Aachen, November 2018) by Alexander Konovalov and Sergio Siccha [[feedback](https://github.com/alex-konovalov/gap-lesson/wiki/Feedback-from-GAP-in-Algebraic-Research-school-(Aachen,-2018))]
 9. GAP Tutorial at [Free Computational Mathematics/Calcul mathématique libre](https://opendreamkit.org/2019/02/11/FreeComputationalMathematicsConference/) (CIRM, Marseilles, February 2019) by Michael Torpey (1st episode only)
+10. GAP Tutorials at weekly "Semigroups and Digraphs in GAP" meetings in St Andrews (February-May 2019) by Alexander Konovalov and Michael Torpey
