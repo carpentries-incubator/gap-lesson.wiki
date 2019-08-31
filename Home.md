@@ -30,3 +30,4 @@ We record where and by whom this lesson has been taught. We also collect the pos
 10. GAP Tutorials at weekly ["Semigroups and Digraphs in GAP"](https://github.com/gap-packages/Semigroups/wiki/Wednesday-Meeting-Minutes) meetings in St Andrews (February-May 2019) by Alexander Konovalov and Michael Torpey
 11. GAP Tutorial at [Sage Days 102 : University of Ibadan, Nigeria](https://opendreamkit.org/2019/07/29/SageDays102/) by Chimere Anabanti
 12. [GAP Tutorial at PGTC 2019](https://github.com/alex-konovalov/gap-lesson/wiki/Feedback-from-GAP-Tutorial-at-PGTC-2019-in-Birmingham) by Alexander Konovalov and Michael Torpey
+13. GAP Tutorial for beginners at [GAP-Singular School, Pfalzakademie, Lambrecht, Germany](https://opendreamkit.org/meetings/2019-04-02-GAPSingularMeeting/) by Michael Torpey
