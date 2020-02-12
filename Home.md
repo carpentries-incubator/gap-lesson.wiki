@@ -31,4 +31,4 @@ We record where and by whom this lesson has been taught. We also collect the pos
 11. GAP Tutorial at [Sage Days 102 : University of Ibadan, Nigeria](https://opendreamkit.org/2019/07/29/SageDays102/) by Chimere Anabanti
 12. [GAP Tutorial at PGTC 2019](https://github.com/alex-konovalov/gap-lesson/wiki/Feedback-from-GAP-Tutorial-at-PGTC-2019-in-Birmingham) by Alexander Konovalov and Michael Torpey
 13. GAP Tutorial for beginners at [GAP-Singular School, Pfalzakademie, Lambrecht, Germany](https://opendreamkit.org/meetings/2019-04-02-GAPSingularMeeting/) by Michael Torpey
-10. GAP Tutorial at [Tools for Discrete Computational Mathematics](https://ccp-codima.github.io/2020-01-21-colchester-workshop/) (University of Essex - Colchester Campus, January 2020) by Alexander Konovalov (1st episode only)
+14. GAP Tutorial at [Tools for Discrete Computational Mathematics](https://ccp-codima.github.io/2020-01-21-colchester-workshop/) (University of Essex - Colchester Campus, January 2020) by Alexander Konovalov (1st episode only)
