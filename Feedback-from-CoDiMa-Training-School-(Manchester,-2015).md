@@ -1,13 +1,13 @@
 This the text from the sticky notes, without alterations.
 
-## Tuesday afternoon session: GAP lesson, instructor Alexander Konovalov
+## Tuesday afternoon session: GAP lesson, instructor Olexandr Konovalov
 
 I forgot to ask for stickies at the right moment and received only one green
 note: "Overall session was excellent! Especially having some quiz meanwhile!".
 But GAP lesson will be continued on Wednesday, so we will hopefully hear more.
 
 I had one hour and covered the
-[1st part of the lesson](http://alex-konovalov.github.io/gap-lesson/01-command-line.html)
+[1st part of the lesson](http://olexandr-konovalov.github.io/gap-lesson/01-command-line.html)
 almost completely. I had to shorten list operations just demonstrating them on
 screen without typing, and also omit `WriteGapIniFile` which I have to show tomorrow
 instead.
@@ -29,7 +29,7 @@ Nick and Michael. There were two quizzes answered on EtherPad
 (as Dima pointed out, the quesiton on `Filtered( Partitions(10), x -> 5 in x);`
 could be formulated better) and one final challenge.
 
-## Wednesday morning session: GAP lesson, instructor Alexander Konovalov
+## Wednesday morning session: GAP lesson, instructor Olexandr Konovalov
 
 ### Green notes:
 
@@ -131,7 +131,7 @@ the pace of the lesson and the lack of the 2nd screen, but not to the content.
 The next step is to polish the beta-version of the lesson in a more collaborative
 way, and attendees were invited to practice their Git+GitHub skills by helping to
 improve the lesson and submit new issues and pull requests at
-https://github.com/alex-konovalov/gap-lesson as a kind of a post-lesson support
+https://github.com/olexandr-konovalov/gap-lesson as a kind of a post-lesson support
 that I can provide.
 
 I agree with all feedback regarding the pace of the lesson. This was the 1st time
@@ -148,7 +148,7 @@ the lesson.
 For the record, I'v spent 1 hour on Tuesday to cover "First session with GAP"
 and left "Some more GAP objects" for self-study. The rest ("Functions in GAP",
 "Using regression tests", "Small groups search", "Attributes and Methods" and
-then walking through http://alex-konovalov.github.io/gap-lesson/discussion.html
+then walking through http://olexandr-konovalov.github.io/gap-lesson/discussion.html
 and helping to customise GAP with `WriteGapIniFile`) took 3 hours on Wednesday.
 
 The lesson was not intended to cover the algorithmic part - that is planned to
