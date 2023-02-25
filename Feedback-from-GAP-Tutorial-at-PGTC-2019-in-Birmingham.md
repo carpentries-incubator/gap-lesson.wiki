@@ -2,7 +2,7 @@ Webpage: https://www.codima.ac.uk/pgtc2019/
 
 # Day 1 - 22nd July 2019
 
-- Alexander Konovalov - First session with GAP (1.5 hrs)
+- Olexandr Konovalov - First session with GAP (1.5 hrs)
 - Michael Torpey - Functions in GAP, Using regression tests, Attributes and Methods (1.5 hrs)
 
 ## Green notes
