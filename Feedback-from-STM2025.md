@@ -1,11 +1,11 @@
-Introduction to programming with GAP at STM 2025 (https://imfm-si.github.io/STM2025/)
+# Introduction to programming with GAP at STM 2025 (https://imfm-si.github.io/STM2025/)
 
 3 September 2025
 
 Instructor: Olexandr Konovalov
 Helpers: Rhys Evans, Russ Woodroofe
 
-Blue stickies (name one thing which you have most enjoyed learning today):
+### Blue stickies (name one thing which you have most enjoyed learning today):
 - This was a really nice introduction to GAP. Thanks!
 - Really like explanation, presentation and documentation in general
 - Good pacing and easy to follow!
@@ -13,17 +13,14 @@ Blue stickies (name one thing which you have most enjoyed learning today):
 - Answers on question
 - Learning new program
 
-Yellow stickies (name one thing you would like to be explained better):
+### Yellow stickies (name one thing you would like to be explained better):
 - Nothing specific, just some more tips and tricks!
 - Maybe use GitHub for sharing code; no syntax highlighting in VS code :(
 - Would like to how to parallelise computation (if possible in GAP); would like to see if group actions are available
 - Fast pace at the end
 - There was something - I forgot :)
 
-
-Yellow stickies:
-
-Follow-up notes based on yellow stickies:
+### Follow-up notes based on yellow stickies:
     
 How to parallelise computation?
 - https://github.com/olexandr-konovalov/scscp-demo
