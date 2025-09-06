@@ -24,3 +24,4 @@ We record where and by whom this lesson has been taught. We also collect the pos
 14. GAP Tutorial at [Tools for Discrete Computational Mathematics](https://ccp-codima.github.io/2020-01-21-colchester-workshop/) (University of Essex - Colchester Campus, January 2020) by Olexandr Konovalov (1st episode only)
 15. GAP Tutorials at weekly ["Semigroups and Digraphs in GAP"](https://github.com/semigroups/Semigroups/wiki/Wednesday-Meeting-Minutes) meetings in St Andrews (September 2021) by Michael Young (formerly Torpey)
 16. GAP Tutorial at [GAP Days Summer 2024](https://www.gapdays.de/gapdays2024-summer/) in St Andrews (August 2024) by Michael Young and Olexandr Konovalov
+17. [Software Tools for Mathematics](https://imfm-si.github.io/STM2025/) (Ljubljana, September 2025) by Olexandr Konovalov [[feedback](https://github.com/carpentries-incubator/gap-lesson/wiki/Feedback-from-STM202)]
