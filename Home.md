@@ -25,4 +25,4 @@ We record where and by whom this lesson has been taught. We also collect the pos
 15. GAP Tutorials at weekly ["Semigroups and Digraphs in GAP"](https://github.com/semigroups/Semigroups/wiki/Wednesday-Meeting-Minutes) meetings in St Andrews (September 2021) by Michael Young (formerly Torpey)
 16. GAP Tutorial at [GAP Days Summer 2024](https://www.gapdays.de/gapdays2024-summer/) in St Andrews (August 2024) by Michael Young and Olexandr Konovalov
 17. [Software Tools for Mathematics](https://imfm-si.github.io/STM2025/) (Ljubljana, September 2025) by Olexandr Konovalov [[feedback](https://github.com/carpentries-incubator/gap-lesson/wiki/Feedback-from-STM2025)]
-18. Self-directed learning among participants in the Mathematical Software vertically integrated project in St Andrews (Sep 2025 & Feb 2026)
+18. Self-directed learning among participants in the [Mathematical Software vertically integrated project](https://www.st-andrews.ac.uk/education/vip/projects/mathematical-software/) in St Andrews (Sep 2025 & Feb 2026)
