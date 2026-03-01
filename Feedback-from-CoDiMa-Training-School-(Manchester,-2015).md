@@ -115,7 +115,7 @@ falls behind or is slow at typing
 
 * Too many feedback requests!!!
 
-## Remarks on the GAP lesson (AK)
+## Remarks on the GAP lesson (OK)
 
 This was a beta-testing of the lesson on GAP, which I have started to develop
 under the EPSRC-funded CoDiMa project. I was inspired by other lessons, in
@@ -162,7 +162,7 @@ session. In the future, the may be other lessons based around other problems and
 intended for more advanced level.
 
 
-## General remarks (AK):
+## General remarks (OK):
 
 * Check if this is suggested somewhere in instructor's guide: how to enter `#` sign on a British Mac keyboard?
 
